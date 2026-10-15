@@ -10,7 +10,7 @@ Three basalt blocks not enough to decorate? What if their was more basalt blocks
 
 This repository has multiple branches for each platform this Minecraft mod supports.
 
-- [`1.21`](https://github.com/lpsmods/basalt-blocks/tree/1.21)
+- [`java`](https://github.com/lpsmods/basalt-blocks/tree/1.21)
 - [`bedrock`](https://github.com/lpsmods/basalt-blocks/tree/bedrock)
 
 ## Mod Data
