@@ -15,10 +15,10 @@ This repository has multiple branches for each platform this Minecraft mod suppo
 
 ## Mod Data
 
-| Key           | Value           |
-| ------------- | --------------- |
-| namespace     | `lpsm_bb`       |
-| basalt-blocks | `basalt-blocks` |
+| Key       | Value           |
+| ----------| --------------- |
+| namespace | `lpsm_bb`       |
+| slug      | `basalt-blocks` |
 
 ## LINKS
 
