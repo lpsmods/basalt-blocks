@@ -5,22 +5,14 @@
 ![Version](https://img.shields.io/curseforge/v/400234?style=for-the-badge)
 ![Game Versions](https://img.shields.io/curseforge/game-versions/400234?style=for-the-badge)
 
-More Basalt.
+Three basalt blocks not enough to decorate? What if there were more basalt blocks, slabs?
 
 ## Mod Data
 
-| Key       | Value           |
-| --------- |-----------------|
-| namespace | `basaltblocks`  |
-| slug      | `basalt-blocks` |
-
-## Loaders
-
-- Bedrock
-- Data Pack
-- Fabric
-- Forge
-- NeoForge
+| Key       | Value               |
+| --------- |---------------------|
+| namespace | `lpsm_basaltblocks` |
+| slug      | `basalt-blocks`     |
 
 ## LINKS
 
