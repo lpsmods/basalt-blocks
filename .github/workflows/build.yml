@@ -60,8 +60,8 @@ jobs:
       - name: Build with Gradle
         shell: bash
         env:
-          GPR_USER: ${{ secrets.GPR_USER }}
-          GPR_KEY: ${{ secrets.GPR_KEY }}
+          GPR_USER: "legopitstop"
+          GPR_KEY: ${{ secrets.GPR_TOKEN }}
         run: |
           : "${GPR_USER:?Set the GPR_USER GitHub Actions secret}"
           : "${GPR_KEY:?Set the GPR_KEY GitHub Actions secret}"
