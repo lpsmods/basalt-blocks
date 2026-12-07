@@ -1,0 +1,140 @@
+# GitHub Actions setup (Settings > Environments)
+# Build requires no custom secrets or variables. GitHub supplies the built-in token.
+# Publish requires these secrets:
+#   CURSEFORGE_API_TOKEN - CurseForge author API token
+#   MODRINTH_TOKEN - Modrinth token with permission to create versions
+# Publish requires these variables:
+#   CURSEFORGE_PROJECT_ID - numeric CurseForge project ID
+#   CURSEFORGE_GAME_VERSION_IDS - JSON array of numeric CurseForge game and loader IDs
+#   MODRINTH_PROJECT_ID - Modrinth project ID
+#   MODRINTH_GAME_VERSIONS - comma-separated Minecraft versions, e.g. 1.21.1,1.21.2
+#   MODRINTH_LOADERS - comma-separated loader IDs, e.g. neoforge
+name: Build and Publish
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing Git tag to build and release
+        required: true
+        type: string
+      changelog:
+        description: Release notes in Markdown
+        required: true
+        type: string
+      release_type:
+        description: CurseForge and Modrinth release type
+        type: choice
+        default: release
+        options:
+          - release
+          - beta
+          - alpha
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment: Build
+    outputs:
+      jar_name: ${{ steps.jar.outputs.name }}
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: refs/tags/${{ inputs.tag }}
+          persist-credentials: false
+
+      - uses: actions/setup-java@v4
+        with:
+          java-version: "21"
+          distribution: temurin
+
+      - uses: gradle/actions/setup-gradle@af1da67850ed9a4cedd57bfd976089dd991e2582 # v4.0.0
+
+      - name: Build with Gradle
+        run: ./gradlew build
+
+      - name: Select the release JAR
+        id: jar
+        shell: bash
+        run: |
+          shopt -s nullglob
+          jars=()
+          for file in build/libs/*.jar; do
+            case "$file" in
+              *-sources.jar|*-javadoc.jar|*-dev.jar|*-plain.jar) continue ;;
+            esac
+            jars+=("$file")
+          done
+          if (( ${#jars[@]} != 1 )); then
+            echo "::error::Expected one release JAR in build/libs, found ${#jars[@]}."
+            exit 1
+          fi
+          printf 'path=%s\n' "${jars[0]}" >> "$GITHUB_OUTPUT"
+          printf 'name=%s\n' "${jars[0]##*/}" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-jar
+          path: ${{ steps.jar.outputs.path }}
+          if-no-files-found: error
+
+      - name: Attach the JAR to a GitHub release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          CHANGELOG: ${{ inputs.changelog }}
+          RELEASE_TYPE: ${{ inputs.release_type }}
+          JAR_PATH: ${{ steps.jar.outputs.path }}
+        run: |
+          if gh release view -- "$TAG" >/dev/null 2>&1; then
+            gh release upload --clobber -- "$TAG" "$JAR_PATH"
+          else
+            flags=()
+            if [[ "$RELEASE_TYPE" != release ]]; then
+              flags+=(--prerelease)
+            fi
+            gh release create --verify-tag --title="$TAG" --notes="$CHANGELOG" \
+              "${flags[@]}" -- "$TAG" "$JAR_PATH"
+          fi
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: Publish
+    permissions: {}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: release-jar
+          path: dist
+
+      - name: Upload the JAR to CurseForge
+        uses: itsmeow/curseforge-upload@v3
+        with:
+          token: ${{ secrets.CURSEFORGE_API_TOKEN }}
+          project_id: ${{ vars.CURSEFORGE_PROJECT_ID }}
+          game_endpoint: minecraft
+          file_path: dist/${{ needs.build.outputs.jar_name }}
+          changelog: ${{ inputs.changelog }}
+          changelog_type: markdown
+          game_versions: ${{ join(fromJSON(vars.CURSEFORGE_GAME_VERSION_IDS), ',') }}
+          release_type: ${{ inputs.release_type }}
+
+      - name: Upload the JAR to Modrinth
+        uses: RubixDev/modrinth-upload@v1
+        with:
+          token: ${{ secrets.MODRINTH_TOKEN }}
+          project_id: ${{ vars.MODRINTH_PROJECT_ID }}
+          file_path: dist/${{ needs.build.outputs.jar_name }}
+          name: ${{ inputs.tag }}
+          version: ${{ inputs.tag }}
+          changelog: ${{ inputs.changelog }}
+          game_versions: ${{ vars.MODRINTH_GAME_VERSIONS }}
+          loaders: ${{ vars.MODRINTH_LOADERS }}
+          release_type: ${{ inputs.release_type }}
