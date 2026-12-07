@@ -1,6 +1,6 @@
 # GitHub Actions setup (Settings > Environments)
 # Build requires these GitHub Packages credentials:
-#   GPR_USER - variable containing the GitHub username that owns the token
+#   GPR_USER - variable or secret containing the GitHub username that owns the token
 #   GPR_KEY - secret containing a classic personal access token with read:packages
 # Publish requires these secrets:
 #   CURSEFORGE_API_TOKEN - CurseForge author API token
@@ -60,10 +60,10 @@ jobs:
       - name: Build with Gradle
         shell: bash
         env:
-          GPR_USER: ${{ vars.GPR_USER }}
+          GPR_USER: ${{ vars.GPR_USER || secrets.GPR_USER }}
           GPR_KEY: ${{ secrets.GPR_KEY }}
         run: |
-          : "${GPR_USER:?Set the GPR_USER variable in the Build environment}"
+          : "${GPR_USER:?Set GPR_USER as a variable or secret in the Build environment}"
           : "${GPR_KEY:?Set the GPR_KEY secret in the Build environment}"
           ./gradlew build "-Pgpr.user=$GPR_USER" "-Pgpr.key=$GPR_KEY"
 
