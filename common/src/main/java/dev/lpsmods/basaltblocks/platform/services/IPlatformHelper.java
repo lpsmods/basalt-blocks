@@ -1,5 +1,8 @@
 package dev.lpsmods.basaltblocks.platform.services;
 
+/**
+ * Author: legopitstop
+ */
 public interface IPlatformHelper {
 
     /**

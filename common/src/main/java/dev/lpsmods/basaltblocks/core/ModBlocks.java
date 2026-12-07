@@ -11,6 +11,9 @@ import net.minecraft.world.phys.BlockHitResult;
 
 import java.util.function.Supplier;
 
+/**
+ * Author: legopitstop
+ */
 @RegistryContainer
 public class ModBlocks {
     public static final RegistryEntry<Block> BASALT_SLAB;

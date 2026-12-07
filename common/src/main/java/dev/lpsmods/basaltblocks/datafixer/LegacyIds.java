@@ -6,6 +6,9 @@ import net.minecraft.resources.ResourceLocation;
 import java.util.List;
 import java.util.stream.Stream;
 
+/**
+ * @author Legopitstop
+ */
 public class LegacyIds {
     public static final List<String> BLOCKS = List.of(
             "basalt_slab",

@@ -4,6 +4,9 @@ import dev.lpsmods.basaltblocks.platform.services.IPlatformHelper;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.loading.FMLLoader;
 
+/**
+ * Author: legopitstop
+ */
 public class NeoForgePlatformHelper implements IPlatformHelper {
 
     @Override

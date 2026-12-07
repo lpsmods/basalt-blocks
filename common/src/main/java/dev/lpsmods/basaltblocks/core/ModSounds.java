@@ -4,6 +4,9 @@ import com.mrcrayfish.framework.api.registry.RegistryContainer;
 import com.mrcrayfish.framework.api.registry.RegistryEntry;
 import net.minecraft.sounds.SoundEvent;
 
+/**
+ * Author: legopitstop
+ */
 @RegistryContainer
 public class ModSounds {
     public static final RegistryEntry<SoundEvent> BLOCK_BASALT_DOOR_CLOSE;

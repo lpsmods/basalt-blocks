@@ -11,6 +11,9 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 
+/**
+ * Author: legopitstop
+ */
 @RegistryContainer
 public class ModCreativeTabs {
     public static final RegistryEntry<CreativeModeTab> MAIN;

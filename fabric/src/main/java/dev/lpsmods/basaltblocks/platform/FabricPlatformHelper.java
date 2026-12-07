@@ -3,6 +3,9 @@ package dev.lpsmods.basaltblocks.platform;
 import dev.lpsmods.basaltblocks.platform.services.IPlatformHelper;
 import net.fabricmc.loader.api.FabricLoader;
 
+/**
+ * Author: legopitstop
+ */
 public class FabricPlatformHelper implements IPlatformHelper {
 
     @Override
