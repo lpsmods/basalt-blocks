@@ -1,0 +1,53 @@
+{
+    "itemGroup.lpsm_basaltblocks": "Bazalt Blokları",
+
+    "advancements.nether.obtain_basalt.title": "Bu Tuz Değil mi?",
+    "advancements.nether.obtain_basalt.description": "Bir bazalt bloğu elde et.",
+
+    "advancements.nether.gather_all_basalt.title": "Bazalt Şart!",
+    "advancements.nether.gather_all_basalt.description": "Tüm bazalt bloklarını topla.",
+
+    "block.lpsm_basaltblocks.basalt_slab": "Bazalt Basamak",
+    "block.lpsm_basaltblocks.basalt_stairs": "Bazalt Merdiven",
+    "block.lpsm_basaltblocks.basalt_wall": "Bazalt Duvar",
+    "block.lpsm_basaltblocks.basalt_button": "Bazalt Düğme",
+    "block.lpsm_basaltblocks.basalt_pressure_plate": "Bazalt Basınç Plakası",
+
+    "block.lpsm_basaltblocks.smooth_basalt_slab": "Pürüzsüz Bazalt Basamak",
+    "block.lpsm_basaltblocks.smooth_basalt_stairs": "Pürüzsüz Bazalt Merdiven",
+    "block.lpsm_basaltblocks.smooth_basalt_wall": "Pürüzsüz Bazalt Duvar",
+    "block.lpsm_basaltblocks.smooth_basalt_button": "Pürüzsüz Bazalt Düğme",
+    "block.lpsm_basaltblocks.smooth_basalt_pressure_plate": "Pürüzsüz Bazalt Basınç Plakası",
+
+    "block.lpsm_basaltblocks.polished_basalt_slab": "İşlenmiş Bazalt Basamak",
+    "block.lpsm_basaltblocks.polished_basalt_stairs": "İşlenmiş Bazalt Merdiven",
+    "block.lpsm_basaltblocks.polished_basalt_wall": "İşlenmiş Bazalt Duvar",
+    "block.lpsm_basaltblocks.chiseled_polished_basalt": "Yontulmuş İşlenmiş Bazalt",
+    "block.lpsm_basaltblocks.polished_basalt_button": "İşlenmiş Bazalt Düğme",
+    "block.lpsm_basaltblocks.polished_basalt_pressure_plate": "İşlenmiş Bazalt Basınç Plakası",
+
+    "block.lpsm_basaltblocks.smooth_polished_basalt": "Pürüzsüz İşlenmiş Bazalt",
+    "block.lpsm_basaltblocks.smooth_polished_basalt_slab": "Pürüzsüz İşlenmiş Bazalt Basamak",
+    "block.lpsm_basaltblocks.smooth_polished_basalt_stairs": "Pürüzsüz İşlenmiş Bazalt Merdiven",
+    "block.lpsm_basaltblocks.smooth_polished_basalt_wall": "Pürüzsüz İşlenmiş Bazalt Duvar",
+    "block.lpsm_basaltblocks.smooth_polished_basalt_button": "Pürüzsüz İşlenmiş Bazalt Düğme",
+    "block.lpsm_basaltblocks.smooth_polished_basalt_pressure_plate": "Pürüzsüz İşlenmiş Bazalt Basınç Plakası",
+
+    "block.lpsm_basaltblocks.cracked_polished_basalt_bricks": "Çatlak İşlenmiş Bazalt Tuğlalar",
+    "block.lpsm_basaltblocks.polished_basalt_bricks": "İşlenmiş Bazalt Tuğlalar",
+    "block.lpsm_basaltblocks.polished_basalt_brick_slab": "İşlenmiş Bazalt Tuğla Basamak",
+    "block.lpsm_basaltblocks.polished_basalt_brick_stairs": "İşlenmiş Bazalt Tuğla Merdiven",
+    "block.lpsm_basaltblocks.polished_basalt_brick_wall": "İşlenmiş Bazalt Tuğla Duvar",
+    "block.lpsm_basaltblocks.polished_basalt_brick_button": "İşlenmiş Bazalt Tuğla Düğme",
+    "block.lpsm_basaltblocks.polished_basalt_brick_pressure_plate": "İşlenmiş Bazalt Tuğla Basınç Plakası",
+    "block.lpsm_basaltblocks.polished_basalt_brick_pillar": "İşlenmiş Bazalt Tuğla Sütun",
+    "block.lpsm_basaltblocks.polished_basalt_brick_door": "İşlenmiş Bazalt Tuğla Kapı",
+    "block.lpsm_basaltblocks.polished_basalt_brick_trapdoor": "İşlenmiş Bazalt Tuğla Tuzak Kapısı",
+
+    "block.lpsm_basaltblocks.cobbled_basalt": "Kırık Bazalt",
+    "block.lpsm_basaltblocks.cobbled_basalt_slab": "Kırık Bazalt Basamak",
+    "block.lpsm_basaltblocks.cobbled_basalt_stairs": "Kırık Bazalt Merdiven",
+    "block.lpsm_basaltblocks.cobbled_basalt_wall": "Kırık Bazalt Duvar",
+    "block.lpsm_basaltblocks.cobbled_basalt_button": "Kırık Bazalt Düğme",
+    "block.lpsm_basaltblocks.cobbled_basalt_pressure_plate": "Kırık Bazalt Basınç Plakası"
+}

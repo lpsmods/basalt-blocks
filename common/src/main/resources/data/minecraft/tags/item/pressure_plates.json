@@ -1,10 +1,10 @@
 {
   "replace": false,
   "values": [
-    "basaltblocks:basalt_pressure_plate",
-    "basaltblocks:smooth_basalt_pressure_plate",
-    "basaltblocks:cobbled_basalt_pressure_plate",
-    "basaltblocks:polished_basalt_pressure_plate",
-    "basaltblocks:polished_basalt_brick_pressure_plate"
+    "lpsm_basaltblocks:basalt_pressure_plate",
+    "lpsm_basaltblocks:smooth_basalt_pressure_plate",
+    "lpsm_basaltblocks:cobbled_basalt_pressure_plate",
+    "lpsm_basaltblocks:polished_basalt_pressure_plate",
+    "lpsm_basaltblocks:polished_basalt_brick_pressure_plate"
   ]
 }

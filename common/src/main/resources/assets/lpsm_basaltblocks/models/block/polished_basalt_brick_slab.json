@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "lpsm_basaltblocks:block/polished_basalt_bricks",
+    "top": "lpsm_basaltblocks:block/polished_basalt_bricks",
+    "side": "lpsm_basaltblocks:block/polished_basalt_bricks"
+  }
+}

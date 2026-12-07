@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "lpsm_basaltblocks:block/polished_basalt_brick_pillar_top",
+    "side": "lpsm_basaltblocks:block/polished_basalt_brick_pillar"
+  }
+}
