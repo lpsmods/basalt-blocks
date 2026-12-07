@@ -57,6 +57,9 @@ jobs:
 
       - name: Build with Gradle
         run: ./gradlew build
+        env:
+          ORG_GRADLE_PROJECT_gpr.user: ${{ vars.GPR_USER }}
+          ORG_GRADLE_PROJECT_gpr.key: ${{ secrets.GPR_KEY }}
 
       - name: Select the release JAR
         id: jar
