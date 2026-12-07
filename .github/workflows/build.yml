@@ -1,5 +1,7 @@
 # GitHub Actions setup (Settings > Environments)
-# Build requires no custom secrets or variables. GitHub supplies the built-in token.
+# Build requires these GitHub Packages credentials:
+#   GPR_USER - variable containing the GitHub username that owns the token
+#   GPR_KEY - secret containing a classic personal access token with read:packages
 # Publish requires these secrets:
 #   CURSEFORGE_API_TOKEN - CurseForge author API token
 #   MODRINTH_TOKEN - Modrinth token with permission to create versions
@@ -56,10 +58,14 @@ jobs:
       - uses: gradle/actions/setup-gradle@af1da67850ed9a4cedd57bfd976089dd991e2582 # v4.0.0
 
       - name: Build with Gradle
-        run: ./gradlew build
+        shell: bash
         env:
-          ORG_GRADLE_PROJECT_gpr.user: ${{ vars.GPR_USER }}
-          ORG_GRADLE_PROJECT_gpr.key: ${{ secrets.GPR_KEY }}
+          GPR_USER: ${{ vars.GPR_USER }}
+          GPR_KEY: ${{ secrets.GPR_KEY }}
+        run: |
+          : "${GPR_USER:?Set the GPR_USER variable in the Build environment}"
+          : "${GPR_KEY:?Set the GPR_KEY secret in the Build environment}"
+          ./gradlew build "-Pgpr.user=$GPR_USER" "-Pgpr.key=$GPR_KEY"
 
       - name: Select the release JAR
         id: jar
