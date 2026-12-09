@@ -10,8 +10,15 @@ Three basalt blocks not enough to decorate? What if their was more basalt blocks
 
 This repository has multiple branches for each platform this Minecraft mod supports.
 
-- [`java`](https://github.com/lpsmods/basalt-blocks/tree/1.21)
+- [`1.21.1`](https://github.com/lpsmods/basalt-blocks/tree/1.21.1)
 - [`bedrock`](https://github.com/lpsmods/basalt-blocks/tree/bedrock)
+
+### Translators
+
+The folders below contain the localization files for each supported edition and version. When adding a language, use `en_us.json` as your template (`en_US.lang` for Bedrock Edition).
+
+- [Multiloader 1.21.1](https://github.com/lpsmods/basalt-blocks/tree/1.21.1/common/src/main/resources/assets/lpsm_basaltblocks/lang)
+- [Bedrock](https://github.com/lpsmods/basalt-blocks/tree/bedrock/resource_packs/basalt-blocks/texts)
 
 ## Mod Data
 
@@ -22,7 +29,7 @@ This repository has multiple branches for each platform this Minecraft mod suppo
 
 ## LINKS
 
-- [Download](https://www.curseforge.com/minecraft/mc-mods/basalt-blocks)
+- [Download](https://lpsmods.dev/projects/basalt-blocks)
 - [Wiki Page](https://docs.lpsmods.dev/basalt-blocks)
 - [License](https://license.lpsmods.dev)
 - [Bug Report](https://github.com/lpsmods/basalt-blocks/issues)
