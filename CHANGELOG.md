@@ -10,7 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 - Updated for Minecraft 1.21.1
 - Requires Framework 0.9.1
-- Changed the namespace from `basaltblocks` to `lpsm_basaltblocks`
+- Changed the namespace from `basaltblocks` to `lpsm_bb`
 
 ## [neoforge-1.1.0] (1.21) - 3/3/2025
 
