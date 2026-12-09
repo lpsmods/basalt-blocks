@@ -63,7 +63,8 @@ jobs:
           display_name: ${{ env.MOD_NAME }}
           changelog: ${{ github.event.release.body }}
           game_endpoint: minecraft
-          game_versions: Minecraft ${{ steps.mod.outputs.minecraft_version }}
+          # CurseForge IDs for Client (9638), Server (9639), Fabric (7499), and NeoForge (10150).
+          game_versions: "Minecraft 1.21:${{ steps.mod.outputs.minecraft_version }},9638,9639,${{ matrix.loader == 'fabric' && '7499' || '10150' }}"
           project_id: "400234"
           token: ${{ secrets.CURSEFORGE_API_TOKEN }}
 
