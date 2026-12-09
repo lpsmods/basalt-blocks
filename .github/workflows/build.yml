@@ -73,7 +73,7 @@ jobs:
         with:
           file_path: ${{ env.MOD_JAR }}
           name: ${{ env.MOD_NAME }}
-          version: ${{ steps.mod.outputs.version }}
+          version: "${{ matrix.loader }}-${{ steps.mod.outputs.minecraft_version }}-${{ steps.mod.outputs.version }}"
           changelog: ${{ github.event.release.body }}
           game_versions: ${{ steps.mod.outputs.minecraft_version }}
           loaders: ${{ matrix.loader }}
