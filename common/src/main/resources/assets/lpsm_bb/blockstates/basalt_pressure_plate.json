@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "lpsm_bb:block/basalt_pressure_plate"
+    },
+    "powered=true": {
+      "model": "lpsm_bb:block/basalt_pressure_plate_down"
+    }
+  }
+}

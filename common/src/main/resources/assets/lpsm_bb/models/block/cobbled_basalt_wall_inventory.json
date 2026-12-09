@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "lpsm_bb:block/cobbled_basalt"
+  }
+}

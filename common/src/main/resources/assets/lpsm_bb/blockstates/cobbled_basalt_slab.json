@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lpsm_bb:block/cobbled_basalt_slab"
+    },
+    "type=double": {
+      "model": "lpsm_bb:block/cobbled_basalt"
+    },
+    "type=top": {
+      "model": "lpsm_bb:block/cobbled_basalt_slab_top"
+    }
+  }
+}

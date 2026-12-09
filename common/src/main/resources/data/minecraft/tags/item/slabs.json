@@ -1,10 +1,10 @@
 {
   "replace": false,
   "values": [
-    "lpsm_basaltblocks:basalt_slab",
-    "lpsm_basaltblocks:smooth_basalt_slab",
-    "lpsm_basaltblocks:cobbled_basalt_slab",
-    "lpsm_basaltblocks:polished_basalt_slab",
-    "lpsm_basaltblocks:polished_basalt_brick_slab"
+    "lpsm_bb:basalt_slab",
+    "lpsm_bb:smooth_basalt_slab",
+    "lpsm_bb:cobbled_basalt_slab",
+    "lpsm_bb:polished_basalt_slab",
+    "lpsm_bb:polished_basalt_brick_slab"
   ]
 }

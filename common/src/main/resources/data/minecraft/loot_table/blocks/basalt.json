@@ -35,7 +35,7 @@
                   "condition": "minecraft:survives_explosion"
                 }
               ],
-              "name": "lpsm_basaltblocks:cobbled_basalt"
+              "name": "lpsm_bb:cobbled_basalt"
             }
           ]
         }

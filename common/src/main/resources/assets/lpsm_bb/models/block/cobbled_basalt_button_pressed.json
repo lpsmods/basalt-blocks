@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_pressed",
+  "textures": {
+    "texture": "lpsm_bb:block/cobbled_basalt"
+  }
+}

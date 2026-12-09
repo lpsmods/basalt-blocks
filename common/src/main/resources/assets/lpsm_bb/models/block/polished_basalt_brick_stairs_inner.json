@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "lpsm_bb:block/polished_basalt_bricks",
+    "top": "lpsm_bb:block/polished_basalt_bricks",
+    "side": "lpsm_bb:block/polished_basalt_bricks"
+  }
+}

@@ -1,0 +1,54 @@
+{
+    "itemGroup.lpsm_bb": "Basalt Blocks",
+
+    "advancements.nether.obtain_basalt.title": "This isn't salt?",
+    "advancements.nether.obtain_basalt.description": "Obtain a basalt block.",
+
+    "advancements.nether.gather_all_basalt.title": "Must get basalt!",
+    "advancements.nether.gather_all_basalt.description": "Get all the basalt blocks.",
+
+    "block.lpsm_bb.basalt_slab": "Basalt Slab",
+    "block.lpsm_bb.basalt_stairs": "Basalt Stairs",
+    "block.lpsm_bb.basalt_wall": "Basalt Wall",
+    "block.lpsm_bb.basalt_button": "Basalt Button",
+    "block.lpsm_bb.basalt_pressure_plate": "Basalt Pressure Plate",
+
+    "block.lpsm_bb.smooth_basalt_slab": "Smooth Basalt Slab",
+    "block.lpsm_bb.smooth_basalt_stairs": "Smooth Basalt Stairs",
+    "block.lpsm_bb.smooth_basalt_wall": "Smooth Basalt Wall",
+    "block.lpsm_bb.smooth_basalt_button": "Smooth Basalt Button",
+    "block.lpsm_bb.smooth_basalt_pressure_plate": "Smooth Basalt Pressure Plate",
+
+    "block.lpsm_bb.polished_basalt_slab": "Polished Basalt Slab",
+    "block.lpsm_bb.polished_basalt_stairs": "Polished Basalt Stairs",
+    "block.lpsm_bb.polished_basalt_wall": "Polished Basalt Wall",
+    "block.lpsm_bb.chiseled_polished_basalt": "Chiseled Polished Basalt",
+    "block.lpsm_bb.polished_basalt_button": "Polished Basalt Button",
+    "block.lpsm_bb.polished_basalt_pressure_plate": "Polished Basalt Pressure Plate",
+
+    "block.lpsm_bb.smooth_polished_basalt": "Smooth Polished Basalt",
+    "block.lpsm_bb.smooth_polished_basalt_slab": "Smooth Polished Basalt Slab",
+    "block.lpsm_bb.smooth_polished_basalt_stairs": "Smooth Polished Basalt Stairs",
+    "block.lpsm_bb.smooth_polished_basalt_wall": "Smooth Polished Basalt Wall",
+    "block.lpsm_bb.smooth_polished_basalt_button": "Smooth Polished Basalt Button",
+    "block.lpsm_bb.smooth_polished_basalt_pressure_plate": "Smooth Polished Basalt Pressure Plate",
+
+    "block.lpsm_bb.cracked_polished_basalt_bricks": "Cracked Polished Basalt Bricks",
+    "block.lpsm_bb.polished_basalt_bricks": "Polished Basalt Bricks",
+    "block.lpsm_bb.polished_basalt_brick_slab": "Polished Basalt Brick Slab",
+    "block.lpsm_bb.polished_basalt_brick_stairs": "Polished Basalt Brick Stairs",
+    "block.lpsm_bb.polished_basalt_brick_wall": "Polished Basalt Brick Wall",
+    "block.lpsm_bb.polished_basalt_brick_button": "Polished Basalt Brick Button",
+    "block.lpsm_bb.polished_basalt_brick_pressure_plate": "Polished Basalt Brick Pressure Plate",
+    "block.lpsm_bb.polished_basalt_brick_pillar": "Polished Basalt Brick Pillar",
+    "block.lpsm_bb.polished_basalt_brick_door": "Polished Basalt Brick Door",
+    "block.lpsm_bb.polished_basalt_brick_trapdoor": "Polished Basalt Brick Trapdoor",
+
+    "block.lpsm_bb.cobbled_basalt": "Cobbled Basalt",
+    "block.lpsm_bb.cobbled_basalt_slab": "Cobbled Basalt Slab",
+    "block.lpsm_bb.cobbled_basalt_stairs": "Cobbled Basalt Stairs",
+    "block.lpsm_bb.cobbled_basalt_wall": "Cobbled Basalt Wall",
+    "block.lpsm_bb.cobbled_basalt_button": "Cobbled Basalt Button",
+    "block.lpsm_bb.cobbled_basalt_pressure_plate": "Cobbled Basalt Pressure Plate"
+
+}

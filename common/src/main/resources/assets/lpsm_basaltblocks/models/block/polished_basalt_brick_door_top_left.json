@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/door_top_left",
-  "textures": {
-    "bottom": "lpsm_basaltblocks:block/polished_basalt_brick_door_bottom",
-    "top": "lpsm_basaltblocks:block/polished_basalt_brick_door_top"
-  }
-}

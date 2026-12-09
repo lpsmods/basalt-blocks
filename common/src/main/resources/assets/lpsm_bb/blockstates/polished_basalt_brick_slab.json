@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lpsm_bb:block/polished_basalt_brick_slab"
+    },
+    "type=double": {
+      "model": "lpsm_bb:block/polished_basalt_bricks"
+    },
+    "type=top": {
+      "model": "lpsm_bb:block/polished_basalt_brick_slab_top"
+    }
+  }
+}

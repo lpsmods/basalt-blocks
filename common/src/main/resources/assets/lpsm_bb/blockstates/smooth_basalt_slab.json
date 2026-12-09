@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lpsm_bb:block/smooth_basalt_slab"
+    },
+    "type=double": {
+      "model": "minecraft:block/smooth_basalt"
+    },
+    "type=top": {
+      "model": "lpsm_bb:block/smooth_basalt_slab_top"
+    }
+  }
+}

@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/template_orientable_trapdoor_open",
-  "textures": {
-    "texture": "lpsm_basaltblocks:block/polished_basalt_brick_trapdoor"
-  }
-}

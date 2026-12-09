@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:smelting",
-  "ingredient": {
-    "item": "lpsm_basaltblocks:polished_basalt_bricks"
-  },
-  "result": {"id":"lpsm_basaltblocks:cracked_polished_basalt_bricks"},
-  "experience": 0.1,
-  "cookingtime": 200
-}
