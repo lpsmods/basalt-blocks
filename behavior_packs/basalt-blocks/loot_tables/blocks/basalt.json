@@ -5,7 +5,7 @@
       "entries": [
         {
           "type": "item",
-          "name": "lpsm_basaltblocks:basalt_cobblestone",
+          "name": "lpsm_bb:basalt_cobblestone",
           "weight": 1,
           "functions": [
             {

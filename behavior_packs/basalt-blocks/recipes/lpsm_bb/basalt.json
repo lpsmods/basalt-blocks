@@ -1,0 +1,11 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "lpsm_bb:basalt"
+    },
+    "tags": ["furnace"],
+    "input": "lpsm_bb:basalt_cobblestone",
+    "output": "minecraft:basalt"
+  }
+}
