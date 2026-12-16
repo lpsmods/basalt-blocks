@@ -2,13 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [1.4.0] () - unreleased
+## [1.4.0] - 0000-00-00
 
-> Make sure to create a backup for your world before updating as This update changes some blockstates.
-
-### General
+### Changed
 
 - Updated for 1.20.51
 - Now requires Assets+ 1.6.0
@@ -20,9 +18,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Polished Basalt Brick Door
 - Polished Basalt Brick Trapdoor
 
-## [1.3.0] () - 5-22-2023
+## [1.3.0] - 0000-00-00
 
-### General
+### Changed
 
 - Updated for 1.19.40
 - Assets plus is no longer needed.
@@ -36,7 +34,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Chiseled Polished Basalt Stairs, Slabs, and Vertical Slabs
 - Polished Basalt Brick Pillar Stairs, Slabs, and Vertical Slabs
 
-## [1.2.0] () - 28-6-2022
+## [1.2.0] - 0000-00-00
 
 ### Added
 
